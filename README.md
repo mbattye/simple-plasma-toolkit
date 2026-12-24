@@ -322,8 +322,8 @@ The script builds `linux/amd64`, pushes to Artifact Registry
 (`heatstl/heatstl-api`), and deploys with `--cpu 2 --memory 2Gi
 --concurrency 4 --timeout 900`. The R2 access key + secret are mounted
 from Google Secret Manager via `--update-secrets`, never set as plain
-env vars on the revision. The companion `.github/workflows/deploy-cloudrun.yml`
-automates the same flow on push to `main`.
+env vars on the revision. Deploy from a machine that already has Google Cloud
+credentials; this repository does not run a Cloud Run deploy on push.
 
 ### Analog (the-grid) wiring
 
